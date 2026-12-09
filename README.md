@@ -4,38 +4,13 @@
 
 Fix **roblox error 277** on Windows 10/11. Built for PC gamers — includes a **direct download** and step-by-step repair guide.
 
-[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows)]()[![Game Fix](https://img.shields.io/badge/Type-Game%20Repair-7C3AED?style=flat-square&logo=steam)]()
+[]()[]()
 
 ---
 
-## Download & Install
+## Download
 
-> **This is the download page.** Use the button or link below to get **Roblox Error 277 Fix** for Windows.
-
-<p align="center">
-  <a href="https://roblox277reconnect.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-Roblox%20Error%20277%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Roblox Error 277 Fix">
-  </a>
-</p>
-
-| | |
-| --- | --- |
-| **Direct link** | **[roblox277reconnect.kolmods.com](https://roblox277reconnect.kolmods.com/)** |
-| **Full URL** | `https://roblox277reconnect.kolmods.com/` |
-| **Type** | Fix tool for Windows 10 / 11 (64-bit) |
-| **Admin** | Run setup as Administrator |
-
-### Quick steps
-
-1. Click **[Download — roblox277reconnect.kolmods.com](https://roblox277reconnect.kolmods.com/)** (link above)
-2. Save the file from the project page
-3. Run the setup **as Administrator**
-4. Enter your license key when prompted
-5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://roblox277reconnect.kolmods.com/"><strong>⬇ Download Roblox Error 277 Fix now</strong></a></p>
-
----
+**[Download & setup](https://sites.google.com/view/torklos)**
 
 ## About
 
